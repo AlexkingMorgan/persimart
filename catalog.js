@@ -4,9 +4,14 @@ const L={ar:{findTitle:'اعثر على منتج',findNote:'اكتب اسم ال
 fa:{findTitle:'کالایی را پیدا کن',findNote:'نام، برند یا بارکد را بنویس، یا عکس بسته را انتخاب کن. یکی کافی است.',photoLabel:'عکس کالا (اختیاری)',photoPrivacy:'فقط خود کالا یا برچسبش؛ حداکثر ۸ مگابایت. عکس تا وقتی خودت نفرستی روی سایت بارگذاری نمی‌شود.',photoRemove:'حذف عکس',photoShare:'اشتراک عکس و متن',photoManual:'اگر ایمیل را باز می‌کنی، عکس را دستی به آن پیوست کن. نشانی دریافت و پاسخ: help@persimart.ca',photoInvalid:'یک عکس JPG، PNG، WebP یا HEIC تا ۸ مگابایت انتخاب کن.',needOne:'نام کالا را بنویس یا یک عکس انتخاب کن.',areaLabel:'محله (اختیاری؛ بدون آدرس)',shareError:'این دستگاه عکس را همراه متن به اشتراک نگذاشت. ایمیل را باز و عکس را دستی پیوست کن.',photoBasket:'سبد درخواست عکس نگه نمی‌دارد. برای فرستادن عکس، «آماده کردن درخواست» را بزن.',demo:'درخواست کالا باز است • فروش و پرداخت هنوز فعال نیست',home:'صفحه اول',title:'همه کالاها',intro:'صدف و برندهای مرتبط را جست‌وجو کن. برای هر کالا بگو چه تعداد و چه قیمتی برایت مناسب است؛ لازم نیست منتظر موجود شدن کالا بمانی.',other:'کالای دیگری می‌خواهم',search:'نام، برند یا کد کالا',brand:'برند',cat:'دسته',request:'درخواست بررسی کالا',note:'این فرم پیام بازارسنجی آماده می‌کند. سفارشی ثبت یا پولی دریافت نمی‌شود.',name:'نام کالا، برند یا سایز',qty:'تعداد بسته',price:'قیمت مدنظر هر بسته به دلار کانادا (اختیاری)',prepare:'آماده کردن درخواست',ready:'پیام آماده شد؛ هنوز ارسال نشده است.',summary:'متن درخواست',copy:'کپی متن',mail:'باز کردن ایمیل',manage:'مدیریت کاتالوگ',edit:'فایل WooCommerce فقط پیش‌نویسِ مخفی است. بعد از راه‌اندازی فروشگاه، همین SKU ثابت مبنای ویرایش گروهی خواهد بود. قیمت، موجودی و عکس از کاتالوگ استعلام نشده‌اند.',csv:'دانلود CSV پیش‌نویس WooCommerce',all:'همه',unconfirmed:'قیمت و موجودی تأیید نشده',ask:'درخواست این کالا',source:'منبع کالا',empty:'نتیجه‌ای نیست. از «کالای دیگری می‌خواهم» استفاده کن.',items:' قلم',copied:'کپی شد.',copyFail:'متن انتخاب شد؛ خودت کپی کن.',Household:'کتری و قوری',hhTitle:'وسایل چای، نه لوازم خانهٔ عمومی',hhNote:'کتری، قوری و ست آن‌ها. برای مدل برقی فقط علاقه‌مندی می‌گیریم؛ مدل بدون نشان تأیید معتبر در بریتیش‌کلمبیا برای فروش اضافه نمی‌شود.',hhAsk:'بگو چه چای‌ساز برقی می‌خواهی',Pita:'نان',Ready:'غذای آماده',research:'فقط بازارسنجی',readyNote:'فقط الویه، بندری و فلافل بسته‌ای. هنوز برای فروش یا تحویل باز نیستند.',Pantry:'اقلام آشپزخانه',Spices:'ادویه و سبزی خشک',Sweets:'نبات و شیرینی',Tea:'چای و دمنوش',Drinks:'نوشیدنی'},
 en:{findTitle:'Find a product',findNote:'Enter a name, brand or barcode, or choose a package photo. Either one is enough.',photoLabel:'Product photo (optional)',photoPrivacy:'Show only the product or label. Maximum 8 MB. This site does not upload your photo.',photoRemove:'Remove photo',photoShare:'Share photo and text',photoManual:'If you open an email, attach the photo manually. Send to and get replies from help@persimart.ca.',photoInvalid:'Choose one JPG, PNG, WebP or HEIC photo up to 8 MB.',needOne:'Enter a product name or choose a photo.',areaLabel:'Neighbourhood (optional; no address)',shareError:'Your device could not share the photo with the text. Open an email and attach the photo manually.',photoBasket:'The request basket does not store photos. To send the photo, choose Prepare request.',demo:'Product inquiries open • No sales or payments yet',home:'Home',title:'All Products',intro:'Search Sadaf and related brands. Tell us how much you’d buy and at what price, even if an item isn’t listed yet.',other:'Request a different product',search:'Name, brand or SKU',brand:'Brand',cat:'Category',request:'Request a product',note:'This form prepares a demand inquiry. No order or payment is taken.',name:'Product name, brand or size',qty:'Pack quantity',price:'Target price per pack in CAD (optional)',prepare:'Prepare request',ready:'Your message is ready. It has not been sent.',summary:'Request message',copy:'Copy message',mail:'Open email app',manage:'Manage catalog',edit:'The WooCommerce file contains hidden drafts only. Once the store is running, use the same SKU for bulk updates. Price, inventory and photo permissions have not been confirmed.',csv:'Download WooCommerce draft CSV',all:'All',unconfirmed:'Price and availability not confirmed',ask:'Request this product',source:'Product source',empty:'No matches. Use “Request a different product.”',items:' items',copied:'Copied.',copyFail:'Text selected. Copy it manually.',Household:'Kettles & teapots',hhTitle:'Tea essentials only',hhNote:'Kettles, teapots and sets. Electric models are for research only until the exact model’s accepted BC approval mark is verified.',hhAsk:'Tell us which electric tea maker you’d like',Pita:'Bread',Ready:'Ready foods',research:'Demand research only',readyNote:'Only Olivier salad, Bandari and packaged falafel. Not available to buy or pick up yet.',Pantry:'Pantry staples',Spices:'Spices and dried herbs',Sweets:'Rock candy and sweets',Tea:'Tea and herbal tea',Drinks:'Drinks'}};
 for(const [key,strings] of Object.entries({"fa": {"Pantry": "پرشین پنتری", "Attari": "عطاری و ادویه", "pantryNote": "نبات، شیرینی و اقلام منتخب پنتری برای بازارسنجی. هنوز موجودی یا فروش فعال نیست.", "herbTitle": "عطاری و ادویه | فقط بازارسنجی", "herbNote": "این‌ها اقلام خوراکی پیشنهادی‌اند، نه پرفروشِ اثبات‌شده یا عرضهٔ قطعی.", "ravaNote": "محصولات دکتر روازاده: نام یا عکس بسته را بفرست. هیچ قلمی از این برند هنوز برای فروش تأیید نشده است.", "ravaAsk": "درخواست محصول روازاده", "arumAsk": "معرفی «آروم ادا» با نام یا عکس"}, "en": {"Pantry": "Persian Pantry", "Attari": "Herbs & spices", "pantryNote": "Rock candy, sweets and selected pantry staples. No stock or sales are confirmed.", "herbTitle": "Herbs & spices | inquiry only", "herbNote": "These are proposed food items, not verified bestsellers or available offers.", "ravaNote": "Dr. Ravazadeh products: send the name or a package photo. No item from this line is approved for sale in this preview.", "ravaAsk": "Request a Ravazadeh product", "arumAsk": "Identify “Aroom Ada” by name or photo"}, "ar": {"Pantry": "أساسيات المطبخ الفارسي", "Attari": "عطارة وتوابل", "pantryNote": "سكر نبات وحلويات ومؤن مختارة لاختبار الطلب. التوفر والبيع غير مؤكدين.", "herbTitle": "العطارة والتوابل | للاستفسار فقط", "herbNote": "أغذية مقترحة لاختبار الطلب، وليست عروضًا متاحة أو أصنافًا ثبت أنها الأكثر مبيعًا.", "ravaNote": "لمنتجات الدكتور روازاده، أرسل اسم المنتج أو صورة العبوة. لم يُعتمد أي صنف من هذه المجموعة للبيع في هذه المعاينة.", "ravaAsk": "استفسر عن منتج روازاده", "arumAsk": "عرّفنا بعلامة «آروم أدا» بالاسم أو الصورة"}}))Object.assign(L[key],strings);
+L.fa.herbTitle='عطاری و ادویه | ۴۰ انتخاب از عطاری آنلاین';
+L.en.herbTitle='Herbs & spices | 40 picks from Attari Online';
+L.ar.herbTitle='العطارة والتوابل | ٤٠ صنفًا مختارًا من عطاري أونلاين';
+L.fa.herbNote='برگزیده از فهرست مرتب‌شده بر اساس محبوبیت منبع، نه آمار فروش کانادا. قیمت، موجودی و عرضهٔ محلی تأیید نشده‌اند.';
+L.en.herbNote='Picked from the source’s popularity-sorted listings, not Canadian sales data. Local availability and price are unconfirmed.';
+L.ar.herbNote='خيارات من قوائم المصدر المرتبة حسب الشعبية، وليست بيانات مبيعات كندية. التوفر المحلي والسعر غير مؤكدين.';
 const requestProducts=[
  ['Sweets','لواشک کره‌ای بسته کوچک | برند در دست بررسی','Korean-style fruit leather, mini packs | brand to identify','لفائف فاكهة على الطريقة الكورية بعبوات صغيرة | العلامة غير محددة'],
- ...PMselection.herbs.map(([fa,en,ar])=>['Attari',fa,en,ar]),
  ['Pita','نان ساندویچی','Sandwich bread','خبز السندويشات'],
  ['Drinks','کوکاکولا تکی','Coca-Cola single','كوكاكولا — عبوة واحدة'],
  ['Drinks','کوکاکولا بسته‌ای','Coca-Cola multipack','كوكاكولا — عبوة متعددة'],
@@ -17,13 +22,49 @@ const requestProducts=[
  ['Ready','بندری','Bandari','بندري'],
  ['Ready','فلافل بسته‌ای','Packaged falafel','فلافل معبّأة']
 ].map(([Category,fa,en,ar])=>({SKU:'',Brand:'', 'Title FA':fa,'Title EN':en,'Title AR':ar,Size:'',Category,Source:'',research:true}));
+const attariSources={"f1": "https://attari-online.com/product-category/foods/?orderby=popularity", "f2": "https://attari-online.com/product-category/foods/page/2/?orderby=popularity", "f3": "https://attari-online.com/product-category/foods/page/3/?orderby=popularity", "f4": "https://attari-online.com/product-category/foods/page/4/?orderby=popularity", "d1": "https://attari-online.com/product-category/distillates/?orderby=popularity"};
 const sourcePicks=[
- ['نمک دریا','Sea salt','ملح البحر',''],
- ['روغن ارده کنجد','Sesame oil','زيت السمسم','1 L'],
- ['گلاب','Rose water','ماء الورد','500 mL'],
- ['ارده کنجد','Sesame tahini','طحينة السمسم',''],
- ['کنجد عسلی','Honey sesame','سمسم بالعسل','']
-].map(([fa,en,ar,Size])=>({SKU:'',Brand:'','Title FA':fa,'Title EN':en,'Title AR':ar,Size,Category:'Attari',Source:'https://attari-online.com/',research:true,sourcePick:true}));
+ ["f1", "نمک دریا", "Sea salt", "ملح البحر"],
+ ["f1", "روغن ارده کنجد", "Sesame oil", "زيت السمسم", "1 L"],
+ ["f1", "ارده کنجد", "Sesame tahini", "طحينة السمسم"],
+ ["f1", "کنجد عسلی", "Honey sesame", "سمسم بالعسل"],
+ ["f1", "روغن زیتون", "Olive oil", "زيت الزيتون"],
+ ["f1", "عسل سه‌ستاره دانش", "Danesh three-star honey", "عسل دانش ثلاث نجوم"],
+ ["f1", "شیره انگور", "Grape molasses", "دبس العنب"],
+ ["f1", "ادویه اجدادی", "Traditional spice blend", "خلطة توابل تقليدية"],
+ ["f2", "سرکه سیب", "Apple cider vinegar", "خل التفاح"],
+ ["f2", "روغن حیوانی (روغن زرد)", "Ghee", "سمن حيواني"],
+ ["f2", "سرکه انگور", "Grape vinegar", "خل العنب"],
+ ["f2", "رب انار", "Pomegranate paste", "دبس الرمان"],
+ ["f2", "سه‌شیره", "Three-syrup blend", "خليط ثلاثة أنواع من الدبس"],
+ ["f2", "اسپاگتی", "Spaghetti", "سباغيتي"],
+ ["f2", "شکر سرخ", "Traditional red sugar", "سكر أحمر تقليدي"],
+ ["f2", "حلوا ارده عسلی", "Honey tahini halva", "حلاوة طحينية بالعسل"],
+ ["f2", "زردچوبه", "Turmeric", "كركم"],
+ ["f2", "چوب دارچین", "Cinnamon sticks", "عيدان القرفة"],
+ ["f2", "قهوه نایاب", "Nayab coffee", "قهوة ناياب"],
+ ["f3", "زیتون شور", "Brined olives", "زيتون مملح"],
+ ["f3", "فلفل سیاه آسیاب‌شده", "Ground black pepper", "فلفل أسود مطحون"],
+ ["f3", "عسل هفت‌ستاره دانش", "Danesh seven-star honey", "عسل دانش سبع نجوم"],
+ ["f3", "آبغوره", "Verjuice", "عصير العنب الحامض"],
+ ["f3", "دارچین آسیاب‌شده", "Ground cinnamon", "قرفة مطحونة"],
+ ["f3", "پاستا پیچی", "Spiral pasta", "معكرونة حلزونية", "500 g"],
+ ["f3", "پاستا صدفی", "Shell pasta", "معكرونة أصداف", "500 g"],
+ ["f3", "عسل پنج‌ستاره دانش", "Danesh five-star honey", "عسل دانش خمس نجوم"],
+ ["f3", "زعفران دخترپیچ لعیا", "Laya bundled saffron", "زعفران لايا في حزمة"],
+ ["f3", "رب میوه نسترن", "Rosehip paste", "معجون ثمار الورد البري"],
+ ["f3", "برنجک", "Puffed rice", "أرز منفوش"],
+ ["f4", "پودر هفت جوانه", "Seven-sprout powder", "مسحوق سبعة أنواع من البراعم"],
+ ["f4", "سماق", "Sumac", "سماق", "100 g"],
+ ["f4", "سویق کامل صبحانه", "Breakfast savigh grain blend", "خليط حبوب سَويق للفطور"],
+ ["f4", "گندمک", "Puffed wheat", "قمح منفوش"],
+ ["f4", "پاستا لوله‌ای", "Tube pasta", "معكرونة أنبوبية", "500 g"],
+ ["f4", "زیره سیاه", "Black cumin (zireh siah)", "كمون أسود"],
+ ["f4", "آبلیمو", "Lemon juice", "عصير الليمون"],
+ ["f4", "شیره خرما", "Date syrup", "دبس التمر"],
+ ["d1", "گلاب", "Rose water", "ماء الورد", "500 mL"],
+ ["d1", "عرق بهارنارنج", "Orange blossom distillate", "ماء زهر البرتقال"]
+].map(([page,fa,en,ar,Size=""])=>({SKU:"",Brand:"","Title FA":fa,"Title EN":en,"Title AR":ar,Size,Category:"Attari",Source:attariSources[page],research:true,sourcePick:true}));
 const selectedPantry=new Set(PMselection.pantry);
 const categoryFor=key=>({Sweets:'Pantry',Spices:'Attari'}[key]||key);
 const viewProducts=[...sourcePicks,...catalogRows.filter(r=>r.Category!=='Pantry'||selectedPantry.has(r.SKU)),...requestProducts].map(r=>({...r,Category:categoryFor(r.Category)}));
@@ -49,7 +90,7 @@ function filter(){
  rows.forEach(r=>{
   const card=append(by('results'),'article','');card.className='box product-card';card.dataset.kind=r.Category;card.dataset.sku=r.SKU;
   const art=append(card,'span','');art.className='brand-art';art.setAttribute('aria-hidden','true');append(art,'span',r.research?(r.Category==='Pita'?'⌑':'◇'):r.Brand.slice(0,1));
-  append(card,'span',r.sourcePick?({fa:'پرفروش به گزارش عطاری آنلاین · فقط استعلام',en:'Source-listed bestseller · inquiry only',ar:'الأكثر مبيعًا بحسب المصدر · للاستفسار فقط'}[lang]):r.research?t('research'):r.Brand).className='tag';append(card,'h3',r['Title '+lang.toUpperCase()]);
+  append(card,'span',r.sourcePick?({fa:'منتخب از فهرست محبوبیت عطاری آنلاین · فقط استعلام',en:'Selected from source popularity list · inquiry only',ar:'مختار من قائمة الشعبية لدى المصدر · للاستفسار فقط'}[lang]):r.research?t('research'):r.Brand).className='tag';append(card,'h3',r['Title '+lang.toUpperCase()]);
   append(card,'p',[r.Size,t(r.Category)].filter(Boolean).join(' • ')).className='small';append(card,'p',t('unconfirmed')).className='sub';
   if(PMBrandy.match({sku:r.SKU,name:productLine(r)})){const x=append(card,'aside','');x.className='brandy-rec';PMBrandy.render(x,{sku:r.SKU,name:productLine(r)},lang,{compact:true})}
   if(r.Source){const a=append(card,'a',t('source'));a.href=r.Source;a.target='_blank';a.rel='noopener noreferrer';a.className='small';}
