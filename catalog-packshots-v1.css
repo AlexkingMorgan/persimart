@@ -1,0 +1,6 @@
+.catalog-order #catalog-photo-filter{appearance:auto;inline-size:1.1rem;block-size:1.1rem;min-height:0;margin:0;accent-color:#245743}
+.product-packshot{inline-size:100%;margin:0 0 .25rem}
+.product-packshot img{display:block;inline-size:100%;block-size:auto;aspect-ratio:4/3;object-fit:contain;border-radius:12px;background:#f8f6ed}
+.product-packshot figcaption,.package-missing{font-size:.76rem;line-height:1.35;color:#425549;margin:.45rem 0}
+.product-packshot figcaption a{text-underline-offset:.16em}
+.package-missing{border-radius:8px;padding:.25rem .55rem;background:#f1f5ee}
