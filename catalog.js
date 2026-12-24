@@ -10,6 +10,9 @@ L.ar.herbTitle='العطارة والتوابل | ٤٠ صنفًا مختارًا
 L.fa.herbNote='برگزیده از فهرست مرتب‌شده بر اساس محبوبیت منبع، نه آمار فروش کانادا. قیمت، موجودی و عرضهٔ محلی تأیید نشده‌اند.';
 L.en.herbNote='Picked from the source’s popularity-sorted listings, not Canadian sales data. Local availability and price are unconfirmed.';
 L.ar.herbNote='خيارات من قوائم المصدر المرتبة حسب الشعبية، وليست بيانات مبيعات كندية. التوفر المحلي والسعر غير مؤكدين.';
+Object.assign(L.fa,{sortLabel:'مرتب‌سازی',featured:'ترتیب پیش‌فرض',best:'پرفروش‌ترین',popular:'محبوب‌ترین',newest:'جدیدترین',stockOnly:'فقط کالاهای موجود',noBest:'هنوز دادهٔ فروش ثبت نشده؛ فهرست به ترتیب پیش‌فرض است.',noPopular:'هنوز دادهٔ کافی از درخواست مشتریان نداریم؛ فهرست به ترتیب پیش‌فرض است.',noNewest:'تاریخ اضافه‌شدن کالاهای این فهرست هنوز ثبت نشده است.',noStock:'در این فهرست هیچ کالای با موجودی تأییدشده پیدا نشد.',inStock:'موجود'});
+Object.assign(L.en,{sortLabel:'Sort by',featured:'Default order',best:'Best sellers',popular:'Most popular',newest:'Newest',stockOnly:'In-stock items only',noBest:'No recorded sales yet. Showing the default order.',noPopular:'No recorded customer demand data yet. Showing the default order.',noNewest:'Listing dates are not recorded for these items yet.',noStock:'No items with confirmed stock match your filters.',inStock:'In stock'});
+Object.assign(L.ar,{sortLabel:'الترتيب حسب',featured:'الترتيب الافتراضي',best:'الأكثر مبيعًا',popular:'الأكثر طلبًا',newest:'الأحدث',stockOnly:'المتوفر فقط',noBest:'لا توجد مبيعات مسجلة بعد. نعرض الترتيب الافتراضي.',noPopular:'لا توجد طلبات عملاء مسجلة بعد. نعرض الترتيب الافتراضي.',noNewest:'تواريخ إضافة هذه الأصناف غير مسجلة بعد.',noStock:'لا توجد أصناف بمخزون مؤكد تطابق التصفية.',inStock:'متوفر'});
 const requestProducts=[
  ['Sweets','لواشک کره‌ای بسته کوچک | برند در دست بررسی','Korean-style fruit leather, mini packs | brand to identify','لفائف فاكهة على الطريقة الكورية بعبوات صغيرة | العلامة غير محددة'],
  ['Pita','نان ساندویچی','Sandwich bread','خبز السندويشات'],
@@ -64,7 +67,7 @@ const sourcePicks=[
  ["f4", "شیره خرما", "Date syrup", "دبس التمر"],
  ["d1", "گلاب", "Rose water", "ماء الورد", "500 mL"],
  ["d1", "عرق بهارنارنج", "Orange blossom distillate", "ماء زهر البرتقال"]
-].map(([page,fa,en,ar,Size=""])=>({SKU:"",Brand:"","Title FA":fa,"Title EN":en,"Title AR":ar,Size,Category:"Attari",Source:attariSources[page],research:true,sourcePick:true}));
+].map(([page,fa,en,ar,Size=""])=>({SKU:"",Brand:"","Title FA":fa,"Title EN":en,"Title AR":ar,Size,Category:"Attari",Source:attariSources[page],listedAt:"2026-12-24",research:true,sourcePick:true}));
 const selectedPantry=new Set(PMselection.pantry);
 const categoryFor=key=>({Sweets:'Pantry',Spices:'Attari'}[key]||key);
 const viewProducts=[...sourcePicks,...catalogRows.filter(r=>r.Category!=='Pantry'||selectedPantry.has(r.SKU)),...requestProducts].map(r=>({...r,Category:categoryFor(r.Category)}));
@@ -84,14 +87,18 @@ function productLine(r){return [r.Brand,r['Title '+lang.toUpperCase()],r.Size].f
 function selectItem(r){current=r;showError();by('product').value=r?productLine(r):'';clearDraft();updateBrandy();by('request').scrollIntoView();by('product').focus({preventScroll:true})}
 function filter(){
  const q=normalize(by('search').value);const category=by('cat').value;by('household-note').hidden=category!=='Household';by('ready-note').hidden=category!=='Ready';by('attari-note').hidden=category!=='Attari';by('pantry-note').hidden=category!=='Pantry';
- const rows=viewProducts.filter(r=>(!by('brand').value||r.Brand===by('brand').value)&&(!category?(q||r.Category!=='Attari'||!r.research):category==='Pantry'?(r.Category==='Pantry'||selectedPantry.has(r.SKU)):r.Category===category)&&q.split(/\s+/).every(token=>normalize([r.SKU,r.Brand,r['Title FA'],r['Title EN'],r['Title AR'],r.Size,brandNames[r.Brand]||''].join(' ')).includes(token)));
+ const matchingRows=viewProducts.filter(r=>(!by('brand').value||r.Brand===by('brand').value)&&(!category?(q||r.Category!=='Attari'||!r.research):category==='Pantry'?(r.Category==='Pantry'||selectedPantry.has(r.SKU)):r.Category===category)&&q.split(/\s+/).every(token=>normalize([r.SKU,r.Brand,r['Title FA'],r['Title EN'],r['Title AR'],r.Size,brandNames[r.Brand]||''].join(' ')).includes(token)));
+ const mode=by('catalog-sort').value, stockOnly=by('catalog-stock').checked;
+ const {rows,missing}=PMCatalogOrder.order(matchingRows,mode,stockOnly);
+ const noteKey=stockOnly&&!rows.length?'noStock':missing?({best:'noBest',popular:'noPopular',newest:'noNewest'}[mode]):'';
+ const note=by('catalog-order-note');note.textContent=noteKey?t(noteKey):'';note.hidden=!noteKey;
  by('results').replaceChildren();by('count').textContent=new Intl.NumberFormat(lang).format(rows.length)+t('items');
- if(!rows.length){append(by('results'),'p',t('empty'));return}
+ if(!rows.length){if(!noteKey)append(by('results'),'p',t('empty'));return}
  rows.forEach(r=>{
   const card=append(by('results'),'article','');card.className='box product-card';card.dataset.kind=r.Category;card.dataset.sku=r.SKU;
   const art=append(card,'span','');art.className='brand-art';art.setAttribute('aria-hidden','true');append(art,'span',r.research?(r.Category==='Pita'?'⌑':'◇'):r.Brand.slice(0,1));
   append(card,'span',r.sourcePick?({fa:'منتخب از فهرست محبوبیت عطاری آنلاین · فقط استعلام',en:'Selected from source popularity list · inquiry only',ar:'مختار من قائمة الشعبية لدى المصدر · للاستفسار فقط'}[lang]):r.research?t('research'):r.Brand).className='tag';append(card,'h3',r['Title '+lang.toUpperCase()]);
-  append(card,'p',[r.Size,t(r.Category)].filter(Boolean).join(' • ')).className='small';append(card,'p',t('unconfirmed')).className='sub';
+  append(card,'p',[r.Size,t(r.Category)].filter(Boolean).join(' • ')).className='small';append(card,'p',t(PMCatalogOrder.available(r)?'inStock':'unconfirmed')).className='sub';
   if(PMBrandy.match({sku:r.SKU,name:productLine(r)})){const x=append(card,'aside','');x.className='brandy-rec';PMBrandy.render(x,{sku:r.SKU,name:productLine(r)},lang,{compact:true})}
   if(r.Source){const a=append(card,'a',t('source'));a.href=r.Source;a.target='_blank';a.rel='noopener noreferrer';a.className='small';}
   const b=append(card,'button',t('ask'));b.type='button';b.onclick=()=>selectItem(r);
@@ -103,10 +110,11 @@ function render(){
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));by('lang').value=lang; by('save-request').textContent=PMshop.text(lang,'save');
  fillOptions('brand',[...new Set(viewProducts.map(x=>x.Brand).filter(Boolean))],x=>brandNames[x]&&lang!=='en'?brandNames[x]+' · '+x:x);
  fillOptions('cat',[...new Set(viewProducts.map(x=>x.Category))],t);
+ const sort=by('catalog-sort'), currentSort=sort.value;sort.replaceChildren(...['featured','best','popular','newest'].map(key=>new Option(t(key),key)));sort.value=currentSort||'featured';
  if(current)by('product').value=productLine(current);
  filter();updatePhoto();showError(errorKey);updateBrandy();
 }
-by('search').oninput=filter;by('brand').onchange=filter;by('cat').onchange=filter;
+by('catalog-sort').onchange=filter;by('catalog-stock').onchange=filter;by('search').oninput=filter;by('brand').onchange=filter;by('cat').onchange=filter;
 by('lang').onchange=()=>{lang=by('lang').value;PMlanguage.save(lang);clearDraft();render()};
 by('other').onclick=()=>selectItem(null);
 const focusInquiry=value=>{selectItem(null);by('product').value=value;updateBrandy()};
