@@ -1,17 +1,15 @@
 'use strict';
 (()=>{
  const labels={
- fa:['دسته‌های فروشگاه','مستقیم به دستهٔ دلخواه برو','شرایط تحویل گروهی را ببین','نورث ونکوور؛ محل و زمان دریافت هنوز اعلام نشده.','۱۶ قلم منتخب','۴۰ گزینه برای بازارسنجی','پیتا و نان ساندویچی','کولا و آب معدنی','نبات، کلوچه و لواشک','ادویه و سبزی خشک','الویه، بندری و فلافل؛ فقط درخواست','کتری، قوری و بررسی چای‌ساز'],
- en:['Shop by category','Go straight to the aisle you need','See group pickup options','North Vancouver; pickup locations and times are not announced yet.','16 selected pantry items','40 ideas to gauge demand','Pita and sandwich bread','Cola and mineral water','Rock candy, cookies and fruit leather','Spices and dried herbs','Olivier, Bandari and falafel; inquiry only','Kettles, teapots and tea-maker inquiries'],
- ar:['تسوّق حسب الفئة','انتقل مباشرة إلى الفئة التي تحتاجها','خيارات الاستلام الجماعي','شمال فانكوفر؛ لم تُعلن مواقع الاستلام أو مواعيده بعد.','١٦ صنفًا مختارًا','٤٠ خيارًا لاختبار الطلب','خبز بيتا وخبز السندويشات','كولا ومياه معدنية','سكر نبات وكعك ولفائف فواكه','توابل وأعشاب مجففة','أوليفييه وبندري وفلافل؛ للاستفسار فقط','غلايات وأباريق وأجهزة شاي للاستفسار']
+ fa:['دسته‌های فروشگاه','مستقیم به دستهٔ دلخواه برو','شرایط تحویل گروهی را ببین','نورث ونکوور؛ محل و زمان دریافت هنوز اعلام نشده.','نبات، شیرینی و اقلام پنتری','ادویه، سبزی خشک و عرقیات','پیتا و نان ساندویچی','کولا و آب معدنی','الویه، بندری و فلافل؛ فقط درخواست','کتری، قوری و بررسی چای‌ساز'],
+ en:['Shop by category','Go straight to the aisle you need','See group pickup options','North Vancouver; pickup locations and times are not announced yet.','Rock candy, sweets and pantry staples','Spices, dried herbs and floral waters','Pita and sandwich bread','Cola and mineral water','Olivier, Bandari and falafel; inquiry only','Kettles, teapots and tea-maker inquiries'],
+ ar:['تسوّق حسب الفئة','انتقل مباشرة إلى الفئة التي تحتاجها','خيارات الاستلام الجماعي','شمال فانكوفر؛ لم تُعلن مواقع الاستلام أو مواعيده بعد.','سكر نبات وحلويات ومؤن','توابل وأعشاب مجففة ومياه عطرية','خبز بيتا وخبز السندويشات','كولا ومياه معدنية','أوليفييه وبندري وفلافل؛ للاستفسار فقط','غلايات وأباريق وأجهزة شاي للاستفسار']
  };
  const categories=[
  ['pantry','Pantry','M6 5h12m-11 0v3l-2 3v8h14v-8l-2-3V5M8 13h8m-8 3h8'],
  ['attari','Attari','M12 21V11m0 2C5 13 3 9 5 5c5 0 7 4 7 8Zm0 2c7 0 9-4 7-8-5 0-7 4-7 8Z'],
  ['pita','Pita','M3 15c0-5 3-9 9-9s9 4 9 9v3H3v-3Zm5-3 2-2m2 3 2-2m2 3 2-2'],
  ['drinks','Drinks','M9 4h6m-5 0v5l-3 3v8h10v-8l-3-3V4m-7 10h10'],
- ['sweets','Sweets','M8 8h8v8H8zM8 9 3 7v10l5-2m8-6 5-2v10l-5-2'],
- ['spices','Spices','M7 5h10m-8 0v3L7 11v8h10v-8l-2-3V5m-5 9h4m-4 2h4'],
  ['ready','Ready','M3 13h18m-16 0a7 7 0 0 1 14 0m-7-7V4M4 17h16'],
  ['household','Household','M6 9h12v6c0 3-2 4-5 4H9c-2 0-3-2-3-4V9Zm12 2h2a2 2 0 0 1 0 4h-2M4 10l2 3m2-6h8m-4 0V5']
  ];

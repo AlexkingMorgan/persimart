@@ -1,0 +1,35 @@
+.hero-photo.pm-film{position:relative;margin:0;overflow:hidden;background:#132b23;color:#fff7e2;border-radius:24px}
+.pm-stage{position:relative;isolation:isolate;min-height:240px;aspect-ratio:1.48;overflow:hidden;background:#241c13 url(persimart-table.webp) center/cover no-repeat}
+.pm-shot{position:absolute;inset:0;opacity:0;background:#211a13}
+.pm-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.pm-tea{opacity:1}
+.pm-tea img{object-position:center 57%}
+.pm-window img{object-position:center 49%}
+.pm-basket img{object-position:center 52%}
+.pm-stage::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(180deg,#100c0936 0%,transparent 25%,transparent 70%,#100b06a6 100%);pointer-events:none}
+.pm-bars{position:absolute;z-index:4;inset:auto 6% 6%;display:flex;gap:5px;direction:ltr}
+.pm-bars i{flex:1;height:2px;overflow:hidden;background:#fff3ce55;border-radius:2px}
+.pm-bars i::after{content:"";display:block;width:100%;height:100%;background:#ffebad}
+.hero-photo.pm-film .pm-film-caption{position:static;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;background:#132b23;color:#fff7e2;text-align:start}
+.pm-film-caption strong,.pm-film-caption small{display:block}
+.pm-film-caption strong{font-size:1.1rem}
+.pm-film-caption small{font-size:.92rem;color:#f1e7cd}
+.pm-replay{flex:none;padding:6px 11px;min-height:44px;font:inherit;font-size:.88rem;border:1px solid #e6c982;border-radius:10px;background:transparent;color:#fff7e2}
+.pm-replay[hidden]{display:none}
+.pm-replay:focus-visible{outline:2px solid #f9d789;outline-offset:3px}
+@media(max-width:480px){.pm-stage{min-height:220px}.hero-photo.pm-film .pm-film-caption{align-items:start;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.pm-bars{display:none}}
+@media(prefers-reduced-motion:no-preference){
+ .playing .pm-tea img{animation:pm-push 1.95s ease-out both}
+ .playing .pm-window{animation:pm-cut .42s 1.42s ease both}
+ .playing .pm-window img{animation:pm-glide 1.62s 1.33s ease-out both}
+ .playing .pm-basket{animation:pm-cut .44s 2.92s ease both}
+ .playing .pm-basket img{animation:pm-push 1.7s 2.88s ease-out both}
+ .playing .pm-bars i::after{animation:pm-fill 1.50s linear both;transform-origin:left}
+ .playing .pm-bars i:nth-child(2)::after{animation-delay:1.50s}
+ .playing .pm-bars i:nth-child(3)::after{animation-delay:3s}
+}
+@keyframes pm-push{from{transform:scale(1.045)}to{transform:scale(1.15)}}
+@keyframes pm-glide{from{transform:scale(1.12) translateX(-2%)}to{transform:scale(1.055) translateX(1%)}}
+@keyframes pm-cut{from{opacity:0}to{opacity:1}}
+@keyframes pm-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
